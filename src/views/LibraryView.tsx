@@ -1,7 +1,7 @@
 import { useEffect, useState, useCallback } from 'react';
 import { Plus, Package, Trash2, ExternalLink, Check, Copy, AlertTriangle, ShieldCheck, RefreshCw, Sparkles, X } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
-import type { Dependency } from '@/lib/supabase';
+import { supabase } from '../lib/supabase';
+import type { Dependency } from '../lib/supabase';
 
 const CATEGORIES = ['frontend', 'backend', 'devops', 'other'] as const;
 const STATUSES = ['latest', 'update_available', 'security_patch', 'verified', 'new'] as const;
