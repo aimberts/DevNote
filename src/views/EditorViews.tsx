@@ -1,7 +1,7 @@
 import { useEffect, useState, useCallback } from 'react';
 import { Plus, Pin, Trash2, FileText, X, Search } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
-import type { Note } from '@/lib/supabase';
+import { supabase } from '../lib/supabase';
+import type { Note } from '../lib/supabase';
 
 export function EditorView({ search }: { search: string }) {
     const [notes, setNotes] = useState<Note[]>([]);

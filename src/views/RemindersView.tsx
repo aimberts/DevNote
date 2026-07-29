@@ -1,7 +1,7 @@
 import { useEffect, useState, useCallback } from 'react';
 import { Plus, Bell, Trash2, Check, Calendar, Flag, X } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
-import type { Reminder } from '@/lib/supabase';
+import { supabase } from '../lib/supabase';
+import type { Reminder } from '../lib/supabase';
 
 const PRIORITIES = ['low', 'medium', 'high'] as const;
 

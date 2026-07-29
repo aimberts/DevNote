@@ -1,7 +1,7 @@
 import { useEffect, useState, useCallback } from 'react';
 import { Plus, Code2, Trash2, Copy, Check, X, Search as SearchIcon } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
-import type { Snippet } from '@/lib/supabase';
+import { supabase } from '../lib/supabase';
+import type { Snippet } from '../lib/supabase';
 
 const LANGUAGES = ['typescript', 'javascript', 'python', 'bash', 'yaml', 'json', 'sql', 'rust', 'go', 'css', 'html'];
 
