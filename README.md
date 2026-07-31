@@ -235,13 +235,13 @@ Before running the application, you'll need to create your own Supabase project.
 
 Developers constantly collect information while working:
 
-- Installation commands
-- Documentation links
-- Reusable code
-- Notes
-- TODOs
-- Bugs
-- Ideas
+- Installation commands.
+- Documentation links.
+- Reusable code.
+- Notes.
+- TODOs.
+- Bugs.
+- Ideas.
 
 Instead of scattering everything across Notion, Markdown files, browser bookmarks, or random text documents, DevNotes keeps everything organized in a single application designed specifically for developers.
 
