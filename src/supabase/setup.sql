@@ -1,5 +1,5 @@
 /*
-# DevNotes — Initial Schema
+# DevNotes — Initial 
 
 Creates the four core tables for the DevNotes admin panel.
 
