@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { FileText, Package, Code2, Bell, TrendingUp, AlertTriangle, ArrowRight, Pin } from 'lucide-react';
+import { FileText, Package, Code2, Bell, AlertTriangle, ArrowRight, Pin } from 'lucide-react';
 import { supabase } from '../lib/supabase';
 import type { Note, Snippet, Dependency, Reminder } from '../lib/supabase';
 import type { View } from '../components/Layout';

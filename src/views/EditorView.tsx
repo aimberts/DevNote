@@ -1,5 +1,5 @@
 import { useEffect, useState, useCallback } from 'react';
-import { Plus, Pin, Trash2, FileText, X, Search } from 'lucide-react';
+import { Plus, Pin, Trash2, FileText, X } from 'lucide-react';
 import { supabase } from '../lib/supabase';
 import type { Note } from '../lib/supabase';
 
